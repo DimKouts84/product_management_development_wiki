@@ -9,6 +9,7 @@
 - [Defining Success](#defining-success)
 - [The AARRR Framework](#the-aarrr-framework-pirate-metrics)
 - [Metric Categories](#metric-categories)
+- [Product Outcomes vs. Delivery Telemetry](#product-outcomes-vs-delivery-telemetry)
 
 ---
 
@@ -135,6 +136,20 @@ Beyond AARRR, modern discovery includes AI search engines (ChatGPT, Gemini, Clau
 
 ---
 
+## Product Outcomes vs. Delivery Telemetry
+
+AARRR and the search-visibility table above answer a product question: did users find us, get value, come back, and pay? A second family of numbers answers a delivery question: is the build system healthy?
+
+| Family | Question it answers | Examples | Where it lives |
+|:-------|:--------------------|:---------|:---------------|
+| **Product outcomes** | Did value move for the user or the business? | Activation rate, retention, revenue, referral | This page |
+| **Delivery telemetry** | Can the team ship change reliably without the system or team degrading? | **DORA Four Keys** (deployment frequency, lead time, change failure rate, restore time), **SPACE** dimensions, flow cycle time, and AI revert % | [Estimations & Velocity](../04-development/estimations-velocity.md) |
+
+> [!IMPORTANT]
+> Do not substitute one family for the other. A faster coding assistant can raise delivery activity while activation and retention stay flat — and speed claims must always be read alongside stability (change failure rate) and human sustainability (SPACE). Delivery telemetry is system health; it is not the ultimate metric from [Defining Success](#defining-success).
+
+---
+
 ## Related Pages
 
 - ← [Go-to-Market](../03-strategy/go-to-market.md) — Metrics to validate GTM strategy
@@ -142,6 +157,8 @@ Beyond AARRR, modern discovery includes AI search engines (ChatGPT, Gemini, Clau
 - → [Retention Psychology](retention-psychology.md) — Deep dive into retention mechanisms
 - → [Onboarding Patterns](../05-design/onboarding-patterns.md) — Activation through great onboarding
 - → [Anti-Patterns](../07-risk-management/anti-patterns.md) — Vanity Metrics anti-pattern
+- → [Estimations & Velocity](../04-development/estimations-velocity.md) — Delivery health signals, separate from AARRR
+- → [Product Operating Principles](../01-foundations/product-operating-principles.md) — Outcomes over activity
 - → [Content Engagement](../03-strategy/content-engagement-strategy.md) — The engagement mechanics behind the metrics
 
 ---
@@ -149,6 +166,8 @@ Beyond AARRR, modern discovery includes AI search engines (ChatGPT, Gemini, Clau
 ## Sources & References
 
 - Legacy notes: `docs/legacy_notion_files/Product Development and Strategy Wiki` (Success Metrics section)
+- Research synthesis: `docs/research/From Code to Command.md`
+- Integrative review: `docs/research/Technical_Product_Management_Fundamentals_2026_AcademicPaper_2026-11-22.docx`
 
 ---
 

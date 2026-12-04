@@ -9,6 +9,7 @@
 - [What is a PRD?](#what-is-a-prd)
 - [PRD Structure Overview](#prd-structure-overview)
 - [Section-by-Section Guide](#section-by-section-guide)
+- [AI-Native PRD Extensions](#ai-native-prd-extensions)
 - [PRD Quality Checklist](#prd-quality-checklist)
 
 ---
@@ -54,6 +55,8 @@ graph TD
 ---
 
 ## Section-by-Section Guide
+
+Sections 1–14 are the baseline for every product. A deterministic feature uses only this guide. When a feature includes a model or an autonomous agent, keep this structure and add the fields in [AI-Native PRD Extensions](#ai-native-prd-extensions).
 
 ### 1. Introduction & Overview
 - Briefly describe the purpose of the software product
@@ -119,6 +122,40 @@ graph TD
 
 ---
 
+## AI-Native PRD Extensions
+
+> [!NOTE]
+> Skip this section when the feature has no model and no agent. Do not add confidence tiers or inference budgets to a deterministic workflow.
+
+These fields extend the numbered sections above. They do not replace them.
+
+### Extending Section 4 — Functional Requirements
+State how uncertain output is allowed to behave:
+
+- **Confidence tiers.** High confidence may proceed automatically. Medium confidence is shown as an editable draft. Low confidence routes to a deterministic fallback.
+- **Graceful degradation.** Define the safe behavior when the model has no answer, times out, or exceeds its cost budget.
+- **Agent bounds.** Name the agent's role, which tools it may call (read versus write), a maximum number of steps, and the condition that stops the run.
+
+### Extending Section 5 — Non-Functional Requirements
+Keep performance, security, usability, and compliance. For a model feature, also set:
+
+- **Trustworthiness.** Validity, safety, security, accountability, explainability, privacy, and fairness — each as a checkable constraint, not a slogan. See [Requirements & User Stories](../04-development/requirements-user-stories.md).
+- **Cost and latency budgets.** Inference cost and response time are viability constraints. A feature that is accurate and too expensive to run is not viable.
+- **Auditability.** Which actions are logged, and who can reconstruct why the system acted.
+
+### Extending Section 7 — Dependencies
+Classical dependencies are systems, APIs, and libraries. Add:
+
+- **Prompt and context quality.** The output depends on the instructions and the data the model sees.
+- **Agent handoffs.** Shared memory, tool access, and the order of handoff between agents.
+- **Governed platform.** The feature depends on an execution layer that injects secrets, records actions, and can roll back. See [Platform as a Product](../04-development/platform-as-product.md).
+
+### Extending Sections 9 and 10 — Acceptance and Risk
+- Acceptance criteria assert **properties** of a generative result, not an exact string. See [Acceptance Criteria](../04-development/acceptance-criteria.md).
+- Risks include model and agent behavior, not only schedule and staffing. See [Risk Management](../07-risk-management/risk-management.md).
+
+---
+
 ## PRD Quality Checklist
 
 | ✅ | Check |
@@ -135,14 +172,29 @@ graph TD
 | ☐ | Timeline includes buffer for unknowns |
 | ☐ | All stakeholders have reviewed and signed off |
 
+### Additional Checks for AI-Native Features
+
+Apply this second list only when the feature includes a model or an agent.
+
+| ✅ | Check |
+|:--:|:------|
+| ☐ | Confidence tiers and the fallback path are written |
+| ☐ | Degradation behavior is defined for timeout, empty context, and budget breach |
+| ☐ | Agent tools, step caps, and stop conditions are explicit |
+| ☐ | Cost and latency budgets are numeric |
+| ☐ | Acceptance criteria assert properties, not an exact generated string |
+| ☐ | Data readiness and the acceptable error bar are recorded, or explicitly out of scope |
+
 ---
 
 ## Related Pages
 
+- → [Product Operating Principles](product-operating-principles.md) — When a spec is the intent artifact
 - → [Basic Terminology](basic-terminology.md) — Terms used throughout PRDs
 - → [Requirements & User Stories](../04-development/requirements-user-stories.md) — Writing effective functional requirements
 - → [Acceptance Criteria](../04-development/acceptance-criteria.md) — Defining testable completion criteria
 - → [Risk Management](../07-risk-management/risk-management.md) — Risk frameworks for PRDs
+- → [Platform as a Product](../04-development/platform-as-product.md) — The governed runtime a model feature depends on
 
 ---
 
@@ -150,6 +202,7 @@ graph TD
 
 - Software Product Management Specialization — Coursera
 - Legacy notes: `docs/legacy_notion_files/Product Document Essentials & Cheatsheet`
+- Research synthesis: `docs/research/From Code to Command.md`
 
 ---
 

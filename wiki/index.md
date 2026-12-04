@@ -36,12 +36,13 @@ graph TD
 ## Sections
 
 ### 🔤 [01 · Foundations](01-foundations/index.md)
-Core terminology, glossary, and PRD document standards. Start here to establish a common language.
+Operating principles, shared vocabulary, and PRD standards. Start here to establish the product job and a common language. Classical practice and AI-era extensions are kept distinct.
 
-| Page                                                                         | Status | Description                          |
-| :--------------------------------------------------------------------------- | :----: | :----------------------------------- |
-| [Basic Terminology](01-foundations/basic-terminology.md)                     |   🟢    | Glossary of product management terms |
-| [Product Document Essentials](01-foundations/product-document-essentials.md) |   🟢    | PRD structure and cheatsheet         |
+| Page                                                                         | Status | Description                                                              |
+| :--------------------------------------------------------------------------- | :----: | :----------------------------------------------------------------------- |
+| [Product Operating Principles](01-foundations/product-operating-principles.md) |   🟢    | The product job, four risks, and classical versus AI-era practice       |
+| [Basic Terminology](01-foundations/basic-terminology.md)                     |   🟢    | Glossary of product management terms, plus a separate AI-era vocabulary |
+| [Product Document Essentials](01-foundations/product-document-essentials.md) |   🟢    | PRD structure, with AI-native add-ons kept apart from the baseline      |
 
 ---
 
@@ -50,7 +51,7 @@ Understanding users, markets, and requirements before building anything.
 
 | Page                                                                   | Status | Description                                     |
 | :--------------------------------------------------------------------- | :----: | :---------------------------------------------- |
-| [User Research](02-discovery/user-research.md)                         |   🟢    | Personas, segmentation, and research methods    |
+| [User Research](02-discovery/user-research.md)                         |   🟢    | Personas, methods, continuous discovery, and data readiness |
 | [Market Analysis](02-discovery/market-analysis.md)                     |   🟢    | TAM/SAM/SOM, competition, and market trends     |
 | [Requirements Solicitation](02-discovery/requirements-solicitation.md) |   🟢    | Elicitation techniques, backlogs, and storymaps |
 
@@ -76,9 +77,11 @@ Translating strategy into actionable development work.
 
 | Page                                                                               | Status | Description                                             |
 | :--------------------------------------------------------------------------------- | :----: | :------------------------------------------------------ |
-| [Requirements & User Stories](04-development/requirements-user-stories.md)         |   🟢    | Requirements types, user stories, INVEST                |
-| [Estimations & Velocity](04-development/estimations-velocity.md)                   |   🟢    | Story points, velocity, Fibonacci estimation            |
-| [Acceptance Criteria](04-development/acceptance-criteria.md)                       |   🟢    | Given-When-Then templates, verification lists           |
+| [Requirements & User Stories](04-development/requirements-user-stories.md)         |   🟢    | Functional vs. NFR (ISO 29148/25010), user stories, INVEST, AI bounds |
+| [Estimations & Velocity](04-development/estimations-velocity.md)                   |   🟢    | Story points, flow metrics, Monte Carlo, DORA/SPACE, AI verification tax |
+| [Acceptance Criteria](04-development/acceptance-criteria.md)                       |   🟢    | Given-When-Then, Three Amigos, DoR/DoD, property-based checks |
+| [Dependency Management](04-development/dependency-management.md)                   |   🟢    | 6-category taxonomy, contract-first, Team Topologies, AI dependencies |
+| [Platform as a Product](04-development/platform-as-product.md)                     |   🟢    | Internal platform, golden paths, and governed agent execution |
 | [Agentic RAG & Data Architecture](04-development/agentic-rag-data-architecture.md) |   🟢    | Enterprise RAG, Knowledge Runtimes, agentic data layers |
 
 ---

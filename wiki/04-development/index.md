@@ -2,7 +2,7 @@
 
 > **Translate strategy into actionable, estimable, and testable work.**
 
-This section covers the mechanics of turning product decisions into development work — writing requirements, estimating effort, and defining acceptance criteria that ensure quality delivery.
+This section covers the mechanics of turning product decisions into development work — writing requirements, estimating effort, defining acceptance criteria, and, when the work needs it, the internal platform those teams run on.
 
 ---
 
@@ -13,10 +13,14 @@ graph TD
     DEV["⚙️ Development"] --> RUS["Requirements & User Stories"]
     DEV --> EV["Estimations & Velocity"]
     DEV --> AC["Acceptance Criteria"]
+    DEV --> DEP["Dependency Management"]
+    DEV --> PLAT["Platform as a Product"]
     DEV --> ARAG["Agentic RAG & Data Arch"]
 
     RUS -->|"Stories are estimated by"| EV
     EV -->|"Sprint capacity drives"| AC
+    DEP -->|"Decouples & sequences"| RUS
+    PLAT -->|"Governed path for"| RUS
     ARAG -->|"Technical specs for"| RUS
     AC -->|"Validates delivery for"| RETRO["08 · Retrospectives"]
 
@@ -27,6 +31,8 @@ graph TD
     style RUS fill:#f87171,stroke:#dc2626,color:#fff
     style EV fill:#f87171,stroke:#dc2626,color:#fff
     style AC fill:#f87171,stroke:#dc2626,color:#fff
+    style DEP fill:#f87171,stroke:#dc2626,color:#fff
+    style PLAT fill:#f87171,stroke:#dc2626,color:#fff
     style ARAG fill:#f87171,stroke:#dc2626,color:#fff
     style RETRO fill:#4f46e5,stroke:#4338ca,color:#fff
     style DISC fill:#059669,stroke:#047857,color:#fff
@@ -39,9 +45,11 @@ graph TD
 
 | Page | Status | Description |
 |:-----|:------:|:------------|
-| [Requirements & User Stories](requirements-user-stories.md) | 🟢 | Business, functional, non-functional requirements; user story format; INVEST criteria |
-| [Estimations & Velocity](estimations-velocity.md) | 🟢 | Story points, Fibonacci estimation, velocity tracking |
-| [Acceptance Criteria](acceptance-criteria.md) | 🟢 | Given-When-Then templates, verification lists |
+| [Requirements & User Stories](requirements-user-stories.md) | 🟢 | Functional vs. NFR (ISO 29148/25010, WCAG 2.2), user stories, INVEST, and AI-era bounds |
+| [Estimations & Velocity](estimations-velocity.md) | 🟢 | Story points, flow metrics, Little's Law, Monte Carlo, DORA/SPACE, and AI verification tax |
+| [Acceptance Criteria](acceptance-criteria.md) | 🟢 | Given-When-Then, Three Amigos, DoR/DoD gates, and property-based checks |
+| [Dependency Management](dependency-management.md) | 🟢 | 6-category taxonomy, contract-first, feature flags, Team Topologies, and provider dependencies |
+| [Platform as a Product](platform-as-product.md) | 🟢 | Internal developer platform, golden paths, and a governed runtime for agents |
 | [Agentic RAG & Data Architecture](agentic-rag-data-architecture.md) | 🟢 | Enterprise RAG, Knowledge Runtimes, agentic data layers, and bot protocols |
 
 
@@ -53,7 +61,10 @@ graph TD
 - **INVEST Criteria**: Independent, Negotiable, Valuable, Estimatable, Small, Testable
 - **Story Points**: Relative effort estimation using Fibonacci sequence
 - **Velocity**: Work Accomplished ÷ Time
-- **Given-When-Then**: Structured acceptance criteria template
+- **Given-When-Then**: Structured acceptance criteria template for deterministic behavior
+- **Flow Metrics & DORA/SPACE**: Little's Law, cycle time, Monte Carlo forecasting, stability vs. speed
+- **Dependency Management**: Contract-first interfaces, feature flags, Team Topologies, and provider abstraction
+- **Platform as a product**: A golden path teams inherit, plus a governed execution layer when agents are involved
 
 ---
 

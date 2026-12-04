@@ -36,7 +36,7 @@ graph TD
 
 | Page | Status | Description |
 |:-----|:------:|:------------|
-| [User Research](user-research.md) | 🟢 | Personas, segmentation, research methods, and prioritization |
+| [User Research](user-research.md) | 🟢 | Personas, methods, weekly continuous discovery, and an AI-era data-readiness gate |
 | [Market Analysis](market-analysis.md) | 🟢 | TAM/SAM/SOM, competitive analysis, market trends |
 | [Requirements Solicitation](requirements-solicitation.md) | 🟢 | Elicitation techniques, product backlog, storymaps, quality assessments |
 
@@ -48,6 +48,8 @@ graph TD
 - **TAM/SAM/SOM**: Market sizing hierarchy from total opportunity to obtainable share
 - **Competitive Analysis**: Systematic evaluation of competitor products and positioning
 - **Elicitation**: Techniques for extracting genuine user needs vs. stated wants
+- **Continuous discovery**: A weekly loop from signal to tested opportunity, for every product
+- **Data readiness**: An AI-era gate — data quality, legality, and an acceptable performance bar — before a model build
 
 ---
 

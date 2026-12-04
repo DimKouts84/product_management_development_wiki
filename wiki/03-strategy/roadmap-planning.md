@@ -69,6 +69,9 @@ graph LR
 | **Finish-Start** | FS | Task A must finish before Task B can start (most common) |
 | **Finish-Finish** | FF | Task A must finish before Task B finishes |
 
+> [!NOTE]
+> `SS/SF/FS/FF`, CPM, and PERT model **schedule sequencing** between tasks. For cross-team, platform, vendor, contract-first, and AI model-provider dependencies, see [Dependency Management](../04-development/dependency-management.md).
+
 ---
 
 ## Work Breakdown Structure (WBS)
@@ -194,6 +197,7 @@ gantt
 
 - ← [Feature Prioritization](feature-prioritization.md) — What goes into the roadmap
 - ← [Go-to-Market](go-to-market.md) — Launch timeline alignment
+- → [Dependency Management](../04-development/dependency-management.md) — Cross-team, vendor, platform, and model-provider dependencies
 - → [Estimations & Velocity](../04-development/estimations-velocity.md) — How to estimate task durations
 - → [Risk Management](../07-risk-management/risk-management.md) — Identifying schedule risks
 
@@ -203,6 +207,7 @@ gantt
 
 - Software Product Management Specialization — Coursera
 - Legacy notes: `docs/legacy_notion_files/Product Planning & Roadmap`
+- Integrative review: `docs/research/Technical_Product_Management_Fundamentals_2026_AcademicPaper_2026-11-22.docx`
 
 ---
 

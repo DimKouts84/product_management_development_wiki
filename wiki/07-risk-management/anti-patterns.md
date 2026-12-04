@@ -68,6 +68,8 @@ graph TD
 **Prioritizing quantity over quality** — focusing solely on pushing out features without considering their true value or impact.
 
 > *Symptom*: Team celebrates shipping velocity but can't point to user outcome improvements.
+>
+> Generated code makes this theater cheaper. A rise in commits or draft features is not evidence the outcome moved. See [Estimations & Velocity](../04-development/estimations-velocity.md).
 
 ### 2. ✨ Shiny Object Syndrome
 **Constantly chasing new trends or technologies** without a strategic rationale, leading to scattered efforts and lack of focus.
@@ -107,7 +109,7 @@ graph TD
 ### 9. 📊 Vanity Metrics
 **Focusing on metrics that look impressive** but don't measure meaningful progress or impact on business goals.
 
-> *Symptom*: Celebrating "10K downloads" while daily active users remain at 200.
+> *Symptom*: Celebrating "10K downloads" while daily active users remain at 200. The same pattern appears when a team celebrates lines of code or AI-assisted commits while retention and revenue do not move. See [Estimations & Velocity](../04-development/estimations-velocity.md).
 
 ### 10. 🔥 Firefighting Mode
 **Constantly reacting to immediate crises**, neglecting long-term strategic planning and product vision.
@@ -218,6 +220,7 @@ Use this checklist to audit your customer-facing flows for deceptive psychology 
 ## Sources & References
 
 - Legacy notes: `docs/legacy_notion_files/Risk Management & Anti-Patterns`
+- Research synthesis: `docs/research/From Code to Command.md`
 - [Design Patterns and Refactoring — Anti-Patterns](https://sourcemaking.com/antipatterns/software-project-management-antipatterns)
 - Video: *The UX Psychology Behind Apps People Can't Stop Using* — uxpeak ([YouTube](https://www.youtube.com/watch?v=2TlIg3VokY8), 2026) — identifying and avoiding manipulative UX dark patterns
 - Article & Taxonomy: *Dark Patterns: Deception by Design* — Harry Brignull (2010, darkpatterns.org)

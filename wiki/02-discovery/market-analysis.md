@@ -50,7 +50,7 @@ graph TD
 | **SOM** | Portion of SAM you can serve with **current** offerings | Near-term revenue target |
 
 > [!TIP]
-> Use **bottom-up analysis** (actual customer data × average revenue) for SOM, and **top-down analysis** (industry reports × market share estimates) for TAM. The gap between top-down TAM and bottom-up SOM reveals your growth opportunity.
+> Use **bottom-up analysis** (reachable accounts × expected contract value or average revenue) for SOM, and **top-down analysis** (industry reports × market share estimates) for TAM. Bottom-up sizing is more defensible because it exposes the unit assumptions driving the number. Treat TAM/SAM/SOM as a **living model** updated as discovery proceeds, not a one-time business-case slide.
 
 ---
 
@@ -91,6 +91,14 @@ graph LR
 | ☐ | Competitor blog and LinkedIn content |
 | ☐ | Industry reports from market research firms |
 
+### Product-Market Fit, Win-Loss, and Substitution Signals
+
+Competitive analysis misses half the market if it ignores non-consumption and manual workarounds:
+
+- **Product-Market Fit (Sean Ellis Test):** Track the percentage of active users who say they would be *"very disappointed"* if the product disappeared. Roughly **40%** serves as a directional heuristic for sustainable growth potential, moderated by category and segment.
+- **Win-Loss Analysis:** Systematically review why deals or signups were won or lost against named alternatives.
+- **Substitution Tracking:** Track what users actually switch from or fall back to—often a spreadsheet, email thread, or manual habit rather than a rival software vendor.
+
 ---
 
 ## Market Differentiation
@@ -124,6 +132,7 @@ graph LR
 ## Sources & References
 
 - Legacy notes: `docs/legacy_notion_files/Product Development and Strategy Wiki` (Market section)
+- Integrative review: `docs/research/Technical_Product_Management_Fundamentals_2026_AcademicPaper_2026-11-22.docx`
 
 ---
 

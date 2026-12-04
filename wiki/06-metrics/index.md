@@ -41,6 +41,7 @@ graph TD
 ## Key Concepts at a Glance
 
 - **AARRR Framework**: Acquisition → Activation → Retention → Referral → Revenue
+- **Delivery telemetry**: Build-system health (defects, reverts, features that reached production), kept separate from product outcomes
 - **North Star Metric**: The single metric that best captures core product value
 - **Variable Ratio Reinforcement**: The psychology behind craving states
 - **Loss Aversion**: Users feel losses 2× more than equivalent gains

@@ -7,6 +7,7 @@
 ## Table of Contents
 
 - [Architectural Paradigm Shift](#architectural-paradigm-shift)
+- [Before the Pipeline: Data Readiness](#before-the-pipeline-data-readiness)
 - [Naive RAG vs. Agentic RAG](#naive-rag-vs-agentic-rag)
 - [The Agentic Data Layer & Knowledge Runtime](#the-agentic-data-layer--knowledge-runtime)
 - [Pre-Training Corpora & Data Ingestion](#pre-training-corpora--data-ingestion)
@@ -28,6 +29,22 @@ Traditional web architectures were engineered for human users navigating via bro
 | **Retrieval Mechanism** | Single-shot keyword match | Multi-step agentic planning, routing, & self-verification |
 | **Content Asset View** | Page-level articles | Modular, independently citatable Knowledge Graph |
 | **Bot Policy** | Crawl control via generic SEO rules | Governed agentic data layer with explicit bot permissions |
+
+---
+
+## Before the Pipeline: Data Readiness
+
+> [!IMPORTANT]
+> Do not choose chunking, a vector store, or a retrieval loop until data readiness is known. The architecture below assumes that gate has been passed.
+
+Before this page's technical choices, a product manager records four facts:
+
+- Which stores the system must use, and which records are missing or stale.
+- Where sources contradict each other, including outdated instructions that a model would treat as current.
+- Which data is sensitive, and what that forbids (leaving the environment, training use, logging).
+- Which evaluation set defines "good enough": accuracy, latency, cost, and how often an unsupported answer is allowed.
+
+The discovery-side of this gate is in [User Research](../02-discovery/user-research.md). How it fits the rest of the product job is in [Product Operating Principles](../01-foundations/product-operating-principles.md).
 
 ---
 
@@ -182,6 +199,9 @@ Choosing a Content Management System for agentic-first visibility requires evalu
 
 ## Related Pages
 
+- ← [User Research](../02-discovery/user-research.md) — The data-readiness gate before this architecture
+- ← [Product Operating Principles](../01-foundations/product-operating-principles.md) — Data readiness as a product risk
+- ← [Platform as a Product](platform-as-product.md) — The governed runtime around retrieval and agents
 - ← [Requirements & User Stories](requirements-user-stories.md) — Defining functional specifications for AI integrations
 - ← [Acceptance Criteria](acceptance-criteria.md) — Verification checklists for software deliverables
 - → [Search Engine Optimization](../03-strategy/search-engine-optimization.md) — Generative Engine Optimization (GEO) and citation strategies
@@ -192,6 +212,7 @@ Choosing a Content Management System for agentic-first visibility requires evalu
 ## Sources & References
 
 - Research Blueprint: `docs/research/Agentic-First Blueprint for Online.md` — Agentic Data Layers, Agentic RAG patterns, and pre-training corpora ingestion
+- Research synthesis: `docs/research/From Code to Command.md` — data readiness before architecture commitment
 - Princeton GEO Research Paper — Sourcing probability and structured passage optimization
 - Enterprise RAG Patterns Guide — Multi-step retrieval and Knowledge Runtime architecture
 - Google Core Update Specifications — Core Web Vitals thresholds and E-E-A-T updates

@@ -43,6 +43,7 @@ graph TD
 
 - **Risk Matrix**: Plotting likelihood × impact to categorize risks
 - **Risk Management Plan**: Structured documentation of risks with indicators and action plans
+- **AI-era governance**: NIST's govern-map-measure-manage loop, and agent controls kept separate from the project risk matrix
 - **Anti-Pattern**: A commonly occurring situation with negative consequences
 - **Behavioral Dark Patterns**: Deceptive psychological nudges (confirmshaming, hostile defaults, fake scarcity, expectation debt, roach motel)
 - **Root Cause Analysis**: Going beyond symptoms to identify underlying problems

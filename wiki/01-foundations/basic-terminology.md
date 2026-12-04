@@ -9,7 +9,8 @@
 - [User Definitions](#user-definitions)
 - [Core Concepts](#core-concepts)
 - [Estimation & Planning Terms](#estimation--planning-terms)
-- [Agile Terminology](#agile-terminology)
+- [Agile Delivery Terms](#agile-delivery-terms)
+- [AI-Era and Platform Terminology](#ai-era-and-platform-terminology)
 
 ---
 
@@ -55,6 +56,30 @@ Anything that the user will be interacting with — screens, controls, input fie
 ### Epic
 A large, high-level user story that can be broken down into smaller user stories. Epics represent significant features or capabilities.
 
+### Opportunity and Solution
+An **opportunity** is a problem worth solving for a defined user. A **solution** is the feature, story, or model behavior proposed in response. Discovery should name the opportunity before the backlog fills with solutions. See [Requirements Solicitation](../02-discovery/requirements-solicitation.md).
+
+### Product Risk
+The reasons an initiative can fail even when the team ships: users may not want it (**desirability**), the business may not be able to sustain it (**viability**), the team may not be able to build and operate it (**feasibility**), and — when a model is involved — the data may be unfit or illegal to use (**data readiness**). See [Product Operating Principles](product-operating-principles.md).
+
+### Continuous Discovery
+A weekly habit of customer and evidence contact, rather than a research phase that starts and stops before each build. See [User Research](../02-discovery/user-research.md).
+
+### Dual-Track Agile
+Running continuous discovery (problem and assumption validation) alongside delivery (building and shipping ready work) inside the same product team. See [Product Operating Principles](product-operating-principles.md).
+
+### Opportunity Solution Tree (OST)
+A visual map linking a target outcome to the opportunity space of user needs, candidate solutions, and assumption tests. See [User Research](../02-discovery/user-research.md).
+
+### Specification
+The written intent the team executes: the PRD, the stories, the constraints, and the acceptance criteria. In an AI-era workflow the specification is still the source of truth for both people and assisting systems. See [Product Document Essentials](product-document-essentials.md).
+
+### Non-Functional Requirement
+**How well** the product must behave: performance, security, usability, and — for model features — cost, latency, fairness, and auditability. See [Requirements & User Stories](../04-development/requirements-user-stories.md).
+
+### Technical Debt
+The future maintenance and velocity cost imposed by expedient past design or implementation choices; it carries compounding interest until deliberately paid down. See [Risk Management](../07-risk-management/risk-management.md).
+
 ### User Story
 A simple way to express requirements, following the format:
 
@@ -94,15 +119,45 @@ graph TD
 
 ---
 
-## Agile Terminology
+## Agile Delivery Terms
+
+These words are how the rest of the wiki talks about delivery. They are classical planning terms. They are not a ceremony manual.
+
+| Term | Definition | Where it is used |
+|:-----|:-----------|:-----------------|
+| **Product backlog** | The ordered list of opportunities, stories, fixes, and improvements the team may build. Order expresses priority, not a promise of sequence. | [Requirements Solicitation](../02-discovery/requirements-solicitation.md) |
+| **Sprint** | A fixed, short delivery window in which the team commits to a slice of the backlog and inspects the result at the end. | [Estimations & Velocity](../04-development/estimations-velocity.md) |
+| **Definition of Ready (DoR)** | The shared readiness gate a story must pass before entering a sprint: clear value rationale, bounded scope, and testable acceptance criteria. | [Acceptance Criteria](../04-development/acceptance-criteria.md) |
+| **Definition of Done** | The shared bar a story must clear before it counts as finished: acceptance criteria met, and the team's quality checks passed. | [Acceptance Criteria](../04-development/acceptance-criteria.md) |
+| **Flow metrics (Cycle time & WIP)** | Empirical system measures — elapsed time from start to finish (**cycle time**) and count of active items (**work in progress**) — used for probabilistic forecasting. | [Estimations & Velocity](../04-development/estimations-velocity.md) |
+| **DORA & SPACE** | Research frameworks measuring delivery system health (**DORA Four Keys**) and multidimensional developer productivity (**SPACE**). | [Estimations & Velocity](../04-development/estimations-velocity.md) |
 
 > [!NOTE]
-> This section will be expanded in future iterations to cover sprint, kanban, scrum ceremonies, and other agile framework terms.
+> A sprint commitment is negotiated capacity, not a target imposed from outside the team. Keep [estimates, targets, and commitments](#estimation--planning-terms) distinct.
+
+---
+
+## AI-Era and Platform Terminology
+
+Use these terms only when the feature includes a model or an autonomous agent. They do not replace the classical vocabulary above.
+
+| Term | Definition |
+|:-----|:-----------|
+| **Probabilistic behavior** | The same request can produce different valid outputs. The spec must say which differences are acceptable. |
+| **Confidence tier** | A band of model certainty that selects an action: act automatically, show an editable draft, or fall back to a deterministic path. |
+| **Graceful degradation** | A defined, safe behavior when the model has no answer, is too slow, or is over budget — not a raw error. |
+| **Verification tax** | The human effort to read, correct, and integrate generated work. It is part of the estimate, not leftover time. See [Estimations & Velocity](../04-development/estimations-velocity.md). |
+| **AgentOps** | Operating discipline for an agent's life: decide value and guardrails, validate changes, and watch live behavior for quiet drift. See [Risk Management](../07-risk-management/risk-management.md). |
+| **Internal Developer Platform (IDP)** | The internal product that gives application teams a supported path for infrastructure, compliance, and — when needed — agent execution. See [Platform as a Product](../04-development/platform-as-product.md). |
+| **Model Context Protocol (MCP)** | An open interface standard for exposing tools and business context to agents without a custom integration per agent. |
+| **Synthetic research participant** | A simulated user response generated by an LLM; useful for dry-running guides, not a valid source of primary customer insight. See [User Research](../02-discovery/user-research.md). |
+| **Provider abstraction layer** | An internal boundary isolating product code from a single model vendor's API, pricing, deprecations, and rate limits. See [Dependency Management](../04-development/dependency-management.md). |
 
 ---
 
 ## Related Pages
 
+- → [Product Operating Principles](product-operating-principles.md) — How these terms fit the product job
 - → [Product Document Essentials](product-document-essentials.md) — How these terms appear in PRDs
 - → [Requirements & User Stories](../04-development/requirements-user-stories.md) — Deep dive into writing effective stories
 - → [Estimations & Velocity](../04-development/estimations-velocity.md) — Story points and velocity in practice
@@ -113,6 +168,8 @@ graph TD
 
 - Software Product Management Specialization — Coursera
 - Legacy notes: `docs/legacy_notion_files/Basic Terminology`
+- Research synthesis: `docs/research/From Code to Command.md`
+- Integrative review: `docs/research/Technical_Product_Management_Fundamentals_2026_AcademicPaper_2026-11-22.docx`
 
 ---
 
